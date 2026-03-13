@@ -1,0 +1,14 @@
+{
+    "name": "consumer-service",
+    "version": "1.0.0",
+    "description": "Processes events and updates materialized views",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "amqplib": "^0.10.3",
+        "pg": "^8.11.3",
+        "uuid": "^9.0.1"
+    }
+}
